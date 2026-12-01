@@ -1,1 +1,80 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T PAY</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f1f5fb;
+ color:#14233d;
+}
+header{
+ background:#102c54;
+ color:white;
+ padding:25px 20px;
+ font-size:28px;
+ font-weight:bold;
+}
+main{padding:20px}
+.card{
+ background:white;
+ padding:20px;
+ border-radius:18px;
+ margin-bottom:18px;
+ box-shadow:0 3px 12px #00000010;
+}
+.balance{
+ background:#1556a5;
+ color:white;
+ border-radius:18px;
+ padding:25px;
+}
+.balance h1{font-size:32px}
+.grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+}
+button{
+ background:#1769d2;
+ color:white;
+ border:0;
+ padding:15px;
+ border-radius:12px;
+ width:100%;
+ font-size:15px;
+}
+.note{color:#65748b;font-size:13px}
+</style>
+</head>
+<body>
+<header>T PAY</header>
+<main>
+<div class="balance">
+<p>Welcome to T PAY</p>
+<h1>₹0.00</h1>
+<p>Payment account not connected</p>
+</div>
+<div class="card">
+<h3>Payment Services</h3>
+<div class="grid">
+<button onclick="alert('Authorized UPI integration required')">Send Money</button>
+<button onclick="alert('Authorized QR integration required')">Scan QR</button>
+<button onclick="alert('Bank partner integration required')">Link Bank</button>
+<button onclick="alert('UPI setup required')">My UPI ID</button>
+</div>
+</div>
+<div class="card">
+<h3>Recent Transactions</h3>
+<p>No transactions yet.</p>
+<p class="note">Live payments will require authorized UPI integration.</p>
+</div>
+</main>
+</body>
+</html>
+
